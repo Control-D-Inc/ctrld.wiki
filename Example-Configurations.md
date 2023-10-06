@@ -3,7 +3,7 @@ The best way to learn something is to see an example. This page provides a few e
 
 You can find your existing configuration file in the following locations, depending on your platform:
 - `/etc/controld/` - on most platforms
-` `/data/controld/` - on some Ubiqiti devices 
+- `/data/controld/` - on some Ubiqiti devices 
 - `/jffs2/controld/` - on DD-WRT, Asus merlin, FreshTomato
 
 ## Simplest

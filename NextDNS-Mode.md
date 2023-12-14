@@ -32,6 +32,7 @@ sh -c 'sh -c "$(curl -sL https://api.controld.com/dl)"'
 ```
 
 ## Windows Install 
+Run this in `cmd` not Powershell. 
 ```
 powershell -Command "(Invoke-WebRequest -Uri 'https://api.controld.com/dl' -UseBasicParsing).Content | Set-Content 'ctrld_install.bat'" && ctrld_install.bat
 ```

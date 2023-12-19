@@ -1,5 +1,5 @@
 # Requirements
-v1.3.2 must be installed in order to use this guide. 
+v1.3.2 or newer must be installed in order to use this guide. 
 
 # Overview 
 `ctrld` is a customizable DNS forwarding proxy server that runs on any operating system, most routers, and can be used to send DNS queries to any upstream, using any DNS protocol. NextDNS mode allows for a 1 liner command setup of `ctrld` with NextDNS service, while relaying client specific metadata (MAC address, IP address, Hostname) to a NextDNS upstream, similar to the [native app](https://github.com/nextdns/nextdns). 

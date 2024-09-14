@@ -33,7 +33,7 @@ Example:
 ```
 $ ctrld start --cd=RESOLVER_ID -vv
 $ ctrld stop
-$ ctrld start # service will run with --cd=RESOLVER_ID and -vv flags.
+$ ctrld start # service will be run with --cd=RESOLVER_ID and -vv flags.
 ```
 
 Passing any new arguments/flags to `ctrld start` will result in old behavior.

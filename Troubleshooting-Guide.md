@@ -101,7 +101,7 @@ Name:	api.controld.com
 Address: 2606:1a40:3::1
 ```
 
-If you're getting the above responses, then `ctrld` is working correctly, and the issue lies elsewhere (read on!). If you do not get the above response while using a Control D DNS resolver, then something is wrong here, which can include:
+If you're getting the above responses, then `ctrld` is working correctly, and the issue lies elsewhere (read on!). If you do not get the above response while using a Control D DNS resolver (the above domain won't resolve using other DNS providers), then something is wrong here, which can include:
 
 1. Lack of Internet connectivity 
 2. Service encountered some unexpected state
